@@ -17729,6 +17729,9 @@ F:	arch/arm/boot/dts/xilinx/ni-7AB9.dts
 F:	arch/arm/boot/dts/xilinx/ni-7ABA.dts
 F:	arch/arm/boot/dts/xilinx/ni-7ABB.dts
 F:	arch/arm/boot/dts/xilinx/ni-lci.dtsi
+F:	drivers/usb/gadget/function/f_hidbulk.c
+F:	drivers/usb/gadget/function/u_hidbulk.h
+F:	drivers/usb/gadget/legacy/lci.c
 
 NATIONAL INSTRUMENTS SERIAL DRIVER
 M:	Chaitanya Vadrevu <chaitanya.vadrevu@emerson.com>
