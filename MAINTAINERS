@@ -17722,6 +17722,13 @@ NATIONAL INSTRUMENTS LCI (VIRTUALBENCH) SUPPORT
 M:	Joe Hershberger <joe.hershberger@ni.com>
 S:	Maintained
 F:	Documentation/devicetree/bindings/misc/ni,lci.yaml
+F:	arch/arm/boot/dts/xilinx/ni-76F6.dts
+F:	arch/arm/boot/dts/xilinx/ni-77DE.dts
+F:	arch/arm/boot/dts/xilinx/ni-78B4.dts
+F:	arch/arm/boot/dts/xilinx/ni-7AB9.dts
+F:	arch/arm/boot/dts/xilinx/ni-7ABA.dts
+F:	arch/arm/boot/dts/xilinx/ni-7ABB.dts
+F:	arch/arm/boot/dts/xilinx/ni-lci.dtsi
 
 NATIONAL INSTRUMENTS SERIAL DRIVER
 M:	Chaitanya Vadrevu <chaitanya.vadrevu@emerson.com>
