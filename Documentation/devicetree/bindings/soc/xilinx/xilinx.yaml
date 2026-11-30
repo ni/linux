@@ -44,6 +44,11 @@ properties:
           - const: xlnx,zynq-zed
           - const: xlnx,zynq-7000
 
+      - description: NI Zynq-7000 based devices
+        items:
+          - const: ni,zynq
+          - const: xlnx,zynq-7000
+
       - items:
           - enum:
               - xlnx,zynqmp-zc1751

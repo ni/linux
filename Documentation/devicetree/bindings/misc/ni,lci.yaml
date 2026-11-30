@@ -1,0 +1,43 @@
+# SPDX-License-Identifier: (GPL-2.0-only OR BSD-2-Clause)
+%YAML 1.2
+---
+$id: http://devicetree.org/schemas/misc/ni,lci.yaml#
+$schema: http://devicetree.org/meta-schemas/core.yaml#
+
+title: NI LCI (VirtualBench) FPGA
+
+maintainers:
+  - Joe Hershberger <joe.hershberger@ni.com>
+
+description:
+  The instrument FPGA on NI VirtualBench devices, which userspace drives
+  through UIO.
+
+properties:
+  compatible:
+    const: ni,lci-1.00.a
+
+  reg:
+    items:
+      - description: FPGA registers
+      - description: DMA buffer the FPGA reads and writes
+
+  interrupts:
+    maxItems: 1
+
+required:
+  - compatible
+  - reg
+  - interrupts
+
+additionalProperties: false
+
+examples:
+  - |
+    #include <dt-bindings/interrupt-controller/arm-gic.h>
+
+    fpga@40000000 {
+        compatible = "ni,lci-1.00.a";
+        reg = <0x40000000 0x140000>, <0x0d600000 0x2a00000>;
+        interrupts = <GIC_SPI 29 IRQ_TYPE_LEVEL_HIGH>;
+    };
